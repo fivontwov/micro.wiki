@@ -1,3 +1,25 @@
+Nếu bạn in trực tiếp một mảng bằng System.out.println(arr); → sẽ ra địa chỉ kiểu [I@xxxx (không đẹp).
+
+Muốn in nội dung mảng, ta dùng Arrays.toString(arr) → kết quả sẽ có dấu ngoặc vuông [].
+```
+int[] arr = {1,2,3};
+System.out.println(Arrays.toString(arr)); // [1, 2, 3]
+```
+[] → Array, List, Set (các cấu trúc tuyến tính).
+
+{} → Map (các cặp key-value).
+```
+List<Integer> list = Arrays.asList(1,2,3);
+System.out.println(list); // [1, 2, 3]
+
+Set<String> set = new HashSet<>(Arrays.asList("a","b"));
+System.out.println(set); // [a, b]
+Map<String,Integer> map = new HashMap<>();
+map.put("apple",3);
+map.put("banana",5);
+System.out.println(map); // {apple=3, banana=5}
+
+```
 # Non-Primitive
 
 ## Collection interface
