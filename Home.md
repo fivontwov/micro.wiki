@@ -7,7 +7,7 @@
 #### `ArrayList` Implementation
 
 <details>
-<summary>ArrayList Code/summary>
+<summary>ArrayList Code</summary>
 
 ```
 package org.example;
