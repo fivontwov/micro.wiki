@@ -330,15 +330,8 @@ Convert to char array
 char arrChar[] = str.toCharArray();
 ```
 
-Char for a specific index i
-```
-char c = str.charAt(i);
-```
 
-Substring
-```
-String sub = str.substring(i, j) // i inclusive, j exclusive
-```
+
 
 To lowercase
 ```
