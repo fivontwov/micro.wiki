@@ -118,6 +118,16 @@ public class Main {
 }
 
 ```
+<details>
+Map: {banana=5, apple=3}
+Apple count: 3
+Get key banana: 5
+Contain key banana: true
+After remove: {apple=3}
+Freq: {c=1, t=1, d=1, e=3, l=1, o=1}
+Freq after clear: {}
+
+</details>
 
 Create a counter for letters in a string
 ```
