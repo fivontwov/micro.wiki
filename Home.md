@@ -119,6 +119,8 @@ public class Main {
 
 ```
 <details>
+<summary>Output map</summary>
+
 Map: {banana=5, apple=3}
 Apple count: 3
 Get key banana: 5
