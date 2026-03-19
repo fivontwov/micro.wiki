@@ -6,6 +6,8 @@
 
 #### `ArrayList` Implementation
 
+<details>
+<summary>ArrayList Code/summary>
 
 ```
 package org.example;
@@ -39,12 +41,16 @@ public class Main {
         System.out.println("Sorted desc: " + arrList);
     }
 }
+</details>
 
 
 ```
 ### Set interface
 
 #### `HashSet` implementation
+<details>
+<summary>HashSet Code</summary>
+
 ```
 package org.example;
 import java.util.*;
@@ -71,14 +77,15 @@ public class Main {
 }
 
 ```
-Remove all map values
-```
-map.clear();
-```
+</details>
+
 
 ### Map Interface
 
 #### `HashMap` implementation
+<details>
+<summary>HashMap code</summary>
+
 ```
 package org.example;
 import java.util.*;
@@ -118,6 +125,8 @@ public class Main {
 }
 
 ```
+</details>
+
 <details>
 <summary>Output map</summary>
 
@@ -139,14 +148,9 @@ for(char c: str.toCharArray()){
 }
 ```
 
-Delete an element with key k1
+Delete an element with key k1 //trả về value của key xóa
 ```
 D deletedEl =  map.remove(k1);
-```
-
-Get an element with key k1
-```
-V el = map.get(k1);
 ```
 
 Get the size of the map
@@ -159,15 +163,7 @@ Check for Empty
 boolean isEmpty = map.isEmpty();
 ```
 
-Check if there is a value with key k1
-```
-boolean contains = map.containsKey(k1);
-```
 
-Remove all map values
-```
-map.clear();
-```
 
 In graph problem, when building adjacecy list from an edge List
 ```
