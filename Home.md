@@ -6,63 +6,40 @@
 
 #### `ArrayList` Implementation
 
-Definition list of Integers
 
-```
-List<Integers> arrList = new ArrayList<>();
-```
 
-Insert an element
-```
-arrList.add(num);
-arrList.add(i, num);
-```
+package org.example;
+import java.util.*;
 
-Delete an element at index i
-```
-int removed = arrList.remove(i);
-```
+public class Main {
+    public static void main(String[] args) {
+        List<Integer> arrList = new ArrayList<>();
+        arrList.add(10);
+        arrList.add(20);
+        arrList.add(1, 15); // chèn vào index 1
+        System.out.println("List: " + arrList);
 
-Set or update an element at index i
-```
-int previousElementAtI = arrList.set(i, num);
-```
+        int removed = arrList.remove(0);
+        System.out.println("Removed: " + removed);
 
-Get an element at index i
-```
-int num = arrList.get(i);
-```
+        arrList.set(0, 99);
+        System.out.println("Updated: " + arrList);
 
-Get the size of the list
-```
-int size = arrList.size();
-```
+        System.out.println("Contains 20? " + arrList.contains(20));
+        System.out.println("vị trí thứ 0 " + arrList.get(0));
+        System.out.println("Index of 99: " + arrList.indexOf(99));
+        System.out.println("size: " + arrList.size());
+        System.out.println("IsEmpty: " + arrList.isEmpty());
+        Integer[] primArr = arrList.toArray(new Integer[0]);
+        for (Integer ar:primArr){
+            System.out.println(ar);
+        }
 
-Check for Empty
-```
-boolean bool = arrList.isEmpty();
-```
+        Collections.sort(arrList, (a, b) -> a-b);
+        System.out.println("Sorted desc: " + arrList);
+    }
+}
 
-Check if there is an element
-```
-boolean bool = arrList.contains(num);
-```
-
-Get the index of a certain value 'num'
-```
-int i = arrList.indexOf(num);
-```
-
-Cast to a primitive list, i.e. ArrayList<Integer> -> int[]
-```
-Integer[] primArr = arrList.toArray();
-```
-
-Sorting
-```
-Collections.sort(arrList, (a, b) -> a-b); // Ascending
-Collections.sort(arrList, (a, b) -> b-a); // Descending
-```
 
 ### Set interface
 
