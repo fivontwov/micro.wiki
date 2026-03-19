@@ -41,10 +41,11 @@ public class Main {
         System.out.println("Sorted desc: " + arrList);
     }
 }
+
+```
 </details>
 
 
-```
 ### Set interface
 
 #### `HashSet` implementation
