@@ -7,7 +7,7 @@
 #### `ArrayList` Implementation
 
 
-
+```
 package org.example;
 import java.util.*;
 
