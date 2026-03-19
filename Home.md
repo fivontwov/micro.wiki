@@ -79,15 +79,44 @@ map.clear();
 ### Map Interface
 
 #### `HashMap` implementation
+```
+package org.example;
+import java.util.*;
 
-Definition
-```
-Map<K, V> map = new HashMap<>();
-```
+public class Main {
+    public static void main(String[] args) {
+        Map<String, Integer> map = new HashMap<>();
+        map.put("apple", 3);
+        map.put("banana", 5);
+        System.out.println("Map: " + map);
 
-Insert / update an element with key k1 with value v1, return the previous element, if present, or `null` if not present
-```
-T previousElement = map.put(k1, v1);
+        int val = map.getOrDefault("apple", 0);
+        System.out.println("Apple count: " + val);
+
+        int el = map.get("banana");
+        System.out.println("Get key banana: " + el);
+
+        boolean contains = map.containsKey("banana");
+        System.out.println("Contain key banana: " + contains);
+
+
+        map.remove("banana");
+        System.out.println("After remove: " + map);
+
+        // Counter cho string
+        String str = "leetcode";
+        Map<Character, Integer> freq = new HashMap<>();
+        for (char c : str.toCharArray()) {
+            freq.put(c, freq.getOrDefault(c, 0) + 1);
+        }
+        System.out.println("Freq: " + freq);
+
+        freq.clear();
+        System.out.println("Freq after clear: " + freq);
+
+    }
+}
+
 ```
 
 Create a counter for letters in a string
