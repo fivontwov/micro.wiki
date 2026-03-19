@@ -45,37 +45,32 @@ public class Main {
 ### Set interface
 
 #### `HashSet` implementation
-![alt](url)
-Definition
 ```
-Set<Integer> set = new HashSet<>();
-```
+package org.example;
+import java.util.*;
 
-Insert an element `num`, return `true` if the set not already contain `num`
-```
-boolean setDoesNotContainNum = set.add(num);
-```
+public class Main {
+    public static void main(String[] args) {
+        Set<Integer> set = new HashSet<>();
+        set.add(5);
+        boolean setDoesNotContainNum = set.add(10);
+        System.out.println("Set: " + set);
+        System.out.println("chưa contain trước đó đk: " + setDoesNotContainNum);
 
-Delete an element `num`, return `true` if `num` was in `set`
-```
-boolean WasInSet = set.remove(num);
-```
+//Kiểu add, remove được không
+        boolean removed = set.remove(5);
+        System.out.println("Removed 5? " + removed);
 
-Check for an element `num`
-```
-boolean contains = set.contains(num);
-```
+        System.out.println("Contains 10? " + set.contains(10));
+        System.out.println("Size: " + set.size());
+        System.out.println("isEmpty: " + set.isEmpty());
+        set.clear();
+        System.out.println("set: " + set);
 
-Get the size of the set
-```
-int size = set.size();
-```
+    }
+}
 
-Check for Empty
 ```
-boolean isEmpty = set.isEmpty();
-```
-
 Remove all map values
 ```
 map.clear();
